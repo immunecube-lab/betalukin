@@ -1,4 +1,6 @@
-# 최종 상세페이지만 공개 저장소에 올린다. 초안·백업·이미지 원본은 제외.
+# 최종 상세페이지와 images 폴더만 공개 저장소에 올린다. 초안·백업은 제외.
 *
 !.gitignore
 !betalukin-detail-refined.html
+!images/
+!images/**
